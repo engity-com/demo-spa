@@ -35,7 +35,7 @@
     "uuid": "14.0.3"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.8",
+    "@biomejs/biome": "2.6.9",
     "@playwright/test": "1.65.1",
     "@rsbuild/core": "2.3.3",
     "@rsbuild/plugin-react": "2.1.1",
