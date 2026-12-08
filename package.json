@@ -39,7 +39,7 @@
     "@playwright/test": "1.65.2",
     "@rsbuild/core": "2.3.8",
     "@rsbuild/plugin-react": "2.1.1",
-    "@rsbuild/plugin-svgr": "2.0.5",
+    "@rsbuild/plugin-svgr": "2.0.6",
     "@tailwindcss/postcss": "4.3.5",
     "@types/node": "26.6.11",
     "@types/postcss-inline-svg": "5.0.4",
