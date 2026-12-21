@@ -49,6 +49,6 @@
     "postcss-inline-svg": "6.0.0",
     "postcss-mixins": "12.1.2",
     "postcss-nested": "9.0.1",
-    "typescript": "7.0.2"
+    "typescript": "7.1.2"
   }
 }
